@@ -2,14 +2,14 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#174d43"><meta name="description" content="蛊真人书房：口令保护的私人在线书架。分书分章、进度记忆、离线阅读。">
+  <meta name="theme-color" content="#111513"><meta name="description" content="蛊真人书房：口令保护的私人在线书架。分书分章、进度记忆、离线阅读。">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; frame-src blob:; base-uri 'self'; form-action 'none'">
-  <title>蛊真人 · 私人书房</title><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
-  <script src="vendor/fflate-0.8.4.js" defer></script><script src="app.js?v=safari-fix-1" defer></script>
+  <title>蛊真人 · 私人书房</title><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="../bookshelf.css"><link rel="stylesheet" href="library.css">
+  <script src="vendor/fflate-0.8.4.js" defer></script><script src="../bookshelf.js" defer></script><script src="app.js?v=bookshelf-2" defer></script>
 </head>
-<body>
+<body class="gu-room">
   <div id="reading-progress" aria-hidden="true"></div>
-  <header class="topbar"><a class="brand" href="#"><span class="brand-icon">阅</span><span>蛊真人书房<small>把故事，放进口袋</small></span></a><div class="header-actions"><button id="help-button" class="quiet">使用说明</button><button id="lock-button" class="secondary small" hidden>锁定书房</button></div></header>
+  <header class="topbar"><a class="brand" href="#"><span class="brand-icon">蛊</span><span>蛊真人书房<small>深夜藏书 · 自在读书</small></span></a><div class="header-actions"><nav class="room-tabs" aria-label="切换书房"><a href="../../">龙族</a><a href="./" aria-current="page">蛊真人</a></nav><button id="help-button" class="quiet">使用说明</button><button id="lock-button" class="secondary small" hidden>锁定书房</button></div></header>
   <main id="app" tabindex="-1"><p class="loading">正在打开书房…</p></main>
   <footer class="site-footer">书在这里，时间慢一点。<span>在线书库 · 私人阅读 · 本机进度</span></footer>
   <dialog id="settings"><form method="dialog"><div class="dialog-heading"><h2>阅读设置</h2><button class="quiet" aria-label="关闭设置">关闭</button></div></form><label class="setting-row">文字大小 <span><button id="font-down" class="quiet" aria-label="减小字号">A−</button><output id="font-value"></output><button id="font-up" class="quiet" aria-label="增大字号">A＋</button></span></label><div class="setting-row">阅读背景<div class="theme-choices"><button data-theme="light">明亮</button><button data-theme="paper">纸张</button><button data-theme="dark">夜间</button></div></div><label class="setting-row">字体<select id="font-family"><option value="serif">宋体 / 衬线</option><option value="sans">黑体 / 无衬线</option></select></label><label class="setting-row">行间距<select id="line-height"><option value="1.8">紧凑</option><option value="2">舒适</option><option value="2.3">宽松</option></select></label><p class="muted">设置和进度自动保存在当前浏览器。</p></dialog>

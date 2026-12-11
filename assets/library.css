@@ -1,0 +1,42 @@
+.longzu-room { --bg:#f4efe5; --bg-deep:#ece3d3; --accent:#833d3a; }
+.longzu-room .topbar { position:relative; height:88px; max-width:1280px; margin:auto; padding:0 40px; background:none; backdrop-filter:none; }
+.longzu-room .brand-mark { border-radius:3px; width:39px; height:44px; color:#833d3a; border-color:#833d3a66; }
+.longzu-room .library-view { max-width:1280px; padding:0 40px 35px; }
+.longzu-room .hero { min-height:420px; grid-template-columns:1.12fr 1fr; border:0; }
+.longzu-room .hero-copy { padding:58px 15px 46px 0; }
+.longzu-room .hero h1 { font-size:clamp(36px,4.3vw,60px); line-height:1.35; letter-spacing:.025em; }
+.longzu-room .hero-intro { max-width:400px; font-size:12px; margin-top:20px; }
+.longzu-room .hero-stats { margin-top:27px; gap:32px; }
+.longzu-room .hero-stat { display:flex; align-items:baseline; gap:8px; }
+.longzu-room .hero-stat strong { font-size:24px; }
+.reading-nook { position:relative; min-height:370px; display:flex; justify-content:center; align-items:center; gap:38px; isolation:isolate; overflow:hidden; }
+.reading-nook::before { position:absolute; z-index:-1; content:''; width:300px; height:300px; border:1px solid #99713f26; border-radius:50%; background:radial-gradient(circle,#cba37020,transparent 65%); }
+.reading-nook::after { content:''; position:absolute; z-index:-1; bottom:48px; width:95%; height:26px; border-radius:50%; background:#77572c18; filter:blur(12px); }
+.reading-nook .book-object:first-child { margin:0; width:142px; height:213px; transform:perspective(900px) rotateY(-24deg) rotateZ(-9deg) translateY(15px); }
+.reading-nook .book-object:nth-child(2) { margin:0; width:170px; height:256px; transform:perspective(900px) rotateY(-19deg) rotateZ(8deg); }
+.nook-note { position:absolute; bottom:6px; right:10%; color:var(--muted); font:11px/1.7 var(--serif); letter-spacing:.3em; }
+.longzu-room .shelf-section { padding-top:25px; }
+.longzu-room .section-heading { margin-bottom:24px; }
+.longzu-room .section-heading .eyebrow { margin-bottom:8px; }
+.longzu-room .section-heading h2 { font-size:26px; letter-spacing:.08em; }
+.longzu-room .section-heading > p { font-size:11px; }
+.longzu-room .source-note { display:block; margin-top:38px; padding:22px 24px; box-shadow:none; background:transparent; border-radius:6px; }
+.longzu-room .source-note h2 { font-size:16px; }.longzu-room .source-note .eyebrow { display:none; }
+.longzu-room .source-summary { margin:12px 0; font-size:11px; }.longzu-room .warning-item { font-size:11px; padding:8px 0; }
+.longzu-room .copyright-note { font-size:10px; margin-top:12px; }
+.longzu-room .continue-panel { margin-top:0; padding:22px 26px; box-shadow:none; }
+.longzu-room .top-action { font-size:12px; }
+[data-theme=night] .longzu-room { --bg:#191817; --bg-deep:#111110; --accent:#cf9180; }
+[data-theme=night] .longzu-room .wood-shelf { --wood-top:#4b3b2d; --wood-front:#30251d; --wood-edge:#68523c; }
+@media(max-width:850px) { .longzu-room .hero { grid-template-columns:1.2fr 1fr; }.reading-nook { gap:5px; }.reading-nook .book-object:first-child { width:110px;height:170px; }.reading-nook .book-object:nth-child(2) { width:135px;height:207px; }.longzu-room .top-action kbd { display:none; } }
+@media(max-width:700px) {
+  .longzu-room .topbar { height:auto; min-height:78px; padding:16px 20px; flex-wrap:wrap; gap:15px; }
+  .longzu-room .topbar-actions { margin-left:auto; }.longzu-room .top-action span { display:none; }
+  .longzu-room .library-view { padding:0 18px 20px; }.longzu-room .hero { display:block; min-height:0; }
+  .longzu-room .hero-copy { padding:38px 4px 0; }.longzu-room .hero h1 { font-size:38px; }
+  .longzu-room .hero-intro { margin-top:16px; }.longzu-room .hero-stats { margin-top:22px;gap:20px; }
+  .reading-nook { min-height:280px; gap:24px; }.reading-nook::before { width:230px;height:230px; }
+  .reading-nook .book-object:first-child { width:115px;height:172px; }.reading-nook .book-object:nth-child(2) { width:140px;height:210px; }
+  .nook-note { bottom:0; }.longzu-room .shelf-section { padding-top:26px; }.longzu-room .section-heading { gap:6px; }
+  .longzu-room .section-heading h2 { font-size:23px; }.longzu-room .source-note { padding:18px; }
+}

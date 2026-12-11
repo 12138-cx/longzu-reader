@@ -12,8 +12,10 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/app.css">
+  <link rel="stylesheet" href="assets/bookshelf.css">
+  <link rel="stylesheet" href="assets/library.css">
 </head>
-<body>
+<body class="longzu-room">
   <div class="app" id="app">
     <header class="topbar">
       <button class="brand" id="brandButton" type="button" aria-label="返回书架">
@@ -25,7 +27,7 @@
       </button>
 
       <div class="topbar-actions">
-        <a class="top-action" href="assets/gu/" style="text-decoration:none">蛊真人书房</a>
+        <nav class="room-tabs" aria-label="切换书房"><a href="./" aria-current="page">龙族</a><a href="assets/gu/">蛊真人</a></nav>
         <button class="top-action" id="globalSearchButton" type="button">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
           <span>全文搜索</span>
@@ -42,22 +44,14 @@
       <section class="hero">
         <div class="hero-copy">
           <p class="eyebrow">PRIVATE LIBRARY · 01</p>
-          <h1>在门重新打开之前，<br><em>把故事放回章节里。</em></h1>
-          <p class="hero-intro">八卷本地藏书，按章节重新整理。阅读位置、书签和显示偏好只保存在这台设备上。</p>
+          <h1>故事有归处，<br><em>此间是书房。</em></h1>
+          <p class="hero-intro">从卡塞尔之门，到黑月升起的海。<br>八卷故事，一架收藏，随时回到上次读到的地方。</p>
           <div class="hero-stats" id="heroStats" aria-label="馆藏统计"></div>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="orbit orbit-a"></div>
-          <div class="orbit orbit-b"></div>
-          <div class="sun-disc"></div>
-          <div class="dragon-line">
-            <svg viewBox="0 0 520 530">
-              <path d="M419 83c-49-39-132-39-184 7-27 24-40 57-28 82 12 25 48 30 76 15 30-16 41-51 25-74-17-25-61-30-95-9-91 55-104 201-42 291 63 91 189 104 263 38 39-35 57-88 42-129-17-45-67-66-111-46-35 16-49 55-33 84 13 23 45 32 68 19"/>
-              <path d="M290 132c-7-27 11-50 41-60M349 402c0 35-25 66-63 78M472 268c18 5 33 17 42 34M33 291c-12-8-21-19-26-32"/>
-              <circle cx="269" cy="112" r="5"></circle>
-            </svg>
-          </div>
-          <p class="hero-quote">“在你最孤单最无望的时候，<br>有一扇门会在你身边打开。”</p>
+        <div class="reading-nook" aria-hidden="true">
+          <span class="book-object tone-1"><span class="book-front"><img class="jacket-image" src="assets/covers/v1.webp" alt=""><span class="binding-shade"></span></span></span>
+          <span class="book-object"><span class="book-front"><img class="jacket-image" src="assets/covers/v3c.webp" alt=""><span class="binding-shade"></span></span></span>
+          <span class="nook-note">一卷一世界 · 一页一重逢</span>
         </div>
       </section>
 
@@ -67,11 +61,11 @@
         <div class="section-heading">
           <div>
             <p class="eyebrow">COLLECTION</p>
-            <h2>全部卷册</h2>
+            <h2>龙族 · 全部卷册</h2>
           </div>
-          <p>点击封面继续阅读。未读时从第一卷开始。</p>
+          <p>挑一本喜欢的，故事从这里继续。</p>
         </div>
-        <div class="book-grid" id="bookGrid"></div>
+        <div class="wood-shelf" id="bookGrid"></div>
       </section>
 
       <section class="source-note" id="sourceNote">
@@ -86,6 +80,7 @@
         <div class="warning-list" id="warningList"></div>
         <p class="copyright-note">本阅读器只读取你提供的本地文本，不联网、不上传。请在合法持有文本的前提下作个人阅读使用。</p>
       </section>
+      <footer class="library-footer"><span>私人藏书 · 慢慢读，常常来</span><span>LONGZU / PRIVATE READING ROOM</span></footer>
     </main>
 
     <section class="reader-view" id="readerView" hidden aria-label="阅读器">
@@ -205,6 +200,7 @@
   </div>
 
   <script src="data/catalog.js"></script>
+  <script src="assets/bookshelf.js"></script>
   <script src="assets/app.js"></script>
 </body>
 </html>

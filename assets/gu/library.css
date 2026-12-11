@@ -1,0 +1,53 @@
+/* The library stays dark; reader paper preferences still apply inside .reading. */
+.gu-room { --serif:"Source Han Serif SC","Songti SC",SimSun,serif; --sans:"Microsoft YaHei",sans-serif; }
+.gu-room:not(.reading) {
+  color-scheme:dark; --bg:#111513; --surface:#191e1a; --text:#e4ddcc; --muted:#aaa794;
+  --line:#a69a6b26; --accent:#c6ad73; --soft:#2a3027;
+  background:radial-gradient(ellipse at 75% 5%,#5c725321,transparent 38%),#111513;
+}
+.gu-room .topbar { max-width:1280px; padding-inline:40px; height:88px; }
+.gu-room .brand { font:600 19px var(--serif); }.gu-room .brand small { font:9px var(--sans);letter-spacing:.24em;margin-top:7px; }
+.gu-room .brand-icon { border-radius:3px; background:transparent; color:#c6ad73; border:1px solid #c6ad7355; font-size:25px; }
+.gu-room:not(.reading) .brand-icon { color:#c6ad73; }
+.gu-room main { max-width:1280px; padding:0 40px 50px; }
+.gu-room .hero { grid-template-columns:1.1fr 1fr; min-height:395px; padding:38px 0 35px; gap:30px; }
+.gu-room .hero h1 { font:400 clamp(36px,4.2vw,58px)/1.4 var(--serif);letter-spacing:.035em;margin-bottom:20px; }
+.gu-room .hero h1 em { font-style:normal;color:#c6ad73; }
+.gu-room .eyebrow { font-size:10px;letter-spacing:.22em;font-weight:500; }
+.gu-room .hero .intro { font-size:12px;line-height:2;max-width:400px; }
+.gu-room .hero-tally { display:flex;gap:24px;font-size:11px;color:var(--muted);margin-top:23px; }
+.gu-room .hero-tally strong { color:var(--text);font:25px var(--serif);margin-right:7px; }
+.dark-landscape { position:relative; isolation:isolate; min-height:320px;display:grid;place-items:center;overflow:hidden; }
+.dark-landscape::before { content:'';position:absolute;z-index:-1;inset:10% 0 0;background:linear-gradient(150deg,transparent 45%,#3d4b3c66 45% 64%,transparent 64%),linear-gradient(30deg,transparent 40%,#34413188 40% 65%,transparent 65%);clip-path:polygon(0 100%,0 70%,21% 31%,36% 56%,64% 5%,100% 70%,100% 100%); }
+.dark-landscape::after { content:'';position:absolute;z-index:-2;width:205px;height:205px;top:30px;right:12%;border:1px solid #c6ad7333;border-radius:50%;box-shadow:0 0 90px #80906117; }
+.dark-landscape .book-object { width:156px;height:235px;transform:perspective(900px) rotateY(-24deg) rotateZ(8deg);box-shadow:20px 25px 28px #0009; }
+.landscape-caption { position:absolute;bottom:0;right:10px;font:11px var(--serif);letter-spacing:.3em;color:#c6ad7380; }
+.gu-room .library-heading { margin-bottom:18px; }.gu-room .library-heading h2 { font:26px var(--serif);letter-spacing:.1em; }.gu-room #book-count { font:11px var(--sans);letter-spacing:0;margin-left:12px; }
+.gu-room .filters { margin-bottom:20px;gap:7px; }.gu-room .chip { border-radius:3px;font-size:12px;padding:8px 19px;min-height:36px; }.gu-room:not(.reading) .chip.active { background:#c6ad731c;color:#d9c48f;box-shadow:inset 0 0 0 1px #c6ad7355; }
+.gu-room .search { font-size:12px;background:var(--surface);border-radius:4px;min-height:40px; }
+.gu-room .wood-shelf { --wood-top:#3e382a;--wood-front:#28251d;--wood-edge:#65573a;background:linear-gradient(90deg,#0003,transparent 8% 92%,#0003),#151a16; }
+.gu-room .shelf-slot::after { box-shadow:0 12px 16px -7px #000b; }
+.gu-room .book-object { --jacket:#22372f;--foil:#cdbb8e; }.gu-room .tone-1 { --jacket:#3a3028; }.gu-room .tone-2 { --jacket:#263338; }.gu-room .tone-3 { --jacket:#323727; }.gu-room .tone-4 { --jacket:#3c2d32; }.gu-room .tone-5 { --jacket:#292d26; }
+.gu-room .jacket-title { font-size:22px; }.gu-room .shelf-info strong { font-weight:400; }.gu-room .shelf-count { font-size:10px; }
+.gu-room .resume { background:#202a22;border:1px solid #c6ad7333;border-radius:5px;margin-bottom:22px;padding:20px 24px;color:#e4ddcc; }.gu-room .resume p { color:#aaa794;font-size:12px; }.gu-room .resume .secondary { background:#c6ad731c;color:#d9c48f; }
+.gu-room:not(.reading) .button { background:#c6ad73;color:#151a16; }.gu-room .privacy-note { font-size:11px; margin-top:30px; }.gu-room .site-footer { max-width:1200px;font-size:11px;letter-spacing:.08em; }
+.gu-room .book-detail { padding-top:35px;gap:40px; }.gu-room .book-detail .book-object { margin:0;width:130px;height:195px;flex-shrink:0; }.gu-room .book-detail h1 { font-family:var(--serif); }
+.gu-room .unlock-panel { max-width:480px;margin:55px auto 40px;padding:35px 40px;border-radius:6px;background:linear-gradient(145deg,#25302588,#151a17);border-color:#c6ad7338;box-shadow:0 30px 90px #0004; }
+.gu-room .unlock-symbol { background:none;color:#c6ad73;border:1px solid #c6ad7355;border-radius:3px;font-family:var(--serif); }
+.gu-room .unlock-panel h1 { font:30px var(--serif); }.gu-room .unlock-panel .muted { font-size:13px; }.gu-room .unlock-panel input[type=password] { border-radius:4px; }
+.gu-room .reading-room-link { color:var(--accent); }
+.gu-room .room-tabs a[aria-current=page] { color:#111513; }
+.gu-room .jacket-medium .jacket-title { font-size:18px; }
+.gu-room .jacket-long .jacket-title { font-size:15px; }
+.gu-room.reading main { max-width:850px;padding-top:24px; }.gu-room.reading .brand-icon { color:var(--accent); }
+@media(max-width:850px) { .gu-room .brand small { display:none; }.gu-room .header-actions { gap:0; }.gu-room .quiet { font-size:12px; } }
+@media(max-width:700px) {
+  .gu-room .topbar { height:auto;min-height:80px;padding:16px 18px;flex-wrap:wrap;gap:14px; }.gu-room .header-actions { margin-left:auto;gap:5px; }.gu-room .brand { font-size:17px; }
+  .gu-room main { padding:0 18px 35px; }.gu-room .hero { grid-template-columns:1fr;padding:35px 4px 20px;gap:8px; }.gu-room .hero h1 { font-size:38px; }.gu-room .hero .intro { font-size:12px; }
+  .dark-landscape { min-height:275px; }.dark-landscape .book-object { width:137px;height:208px; }.dark-landscape::after { right:20%;top:20px; }
+  .gu-room .library-heading { gap:14px; }.gu-room .library-heading h2 { font-size:23px; }.gu-room .jacket-title { font-size:19px; }
+  .gu-room .jacket-medium .jacket-title { font-size:16px; }.gu-room .jacket-long .jacket-title { font-size:12px; }
+  .gu-room .unlock-panel { margin:30px auto;padding:25px 22px; }.gu-room .unlock-panel h1 { font-size:27px; }
+  .gu-room .book-detail { gap:25px;padding-top:25px; }.gu-room .book-detail .book-object { width:100px;height:152px; }.gu-room .book-detail h1 { font-size:23px; }.gu-room .book-detail .jacket-title { font-size:15px; }
+  .gu-room .resume { padding:17px; }.gu-room .resume strong { font-size:14px; }.gu-room.reading main { padding:20px 22px 35px; }
+}

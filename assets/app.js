@@ -177,27 +177,20 @@
         : read > 0
           ? `${read}/${book.chapters.length} 章`
           : "未开始";
+      const coverImage = ['v1', 'v2', 'v3a', 'v3b', 'v3c', 'v4'].includes(book.id) ? `assets/covers/${book.id}.webp` : '';
       return `
-        <button class="book-card" type="button" data-book-id="${book.id}" style="--book-accent:${book.accent};--book-progress:${Math.round(progress * 100)}%">
-          <div class="book-cover">
-            <div class="cover-top">
-              <span class="cover-index">${escapeHtml(book.roman)} · ${String(book.order + 1).padStart(2, "0")}</span>
-              <span class="cover-status">${escapeHtml(status)}</span>
-            </div>
-            <div class="cover-title">
-              <span class="roman">${escapeHtml(book.roman)}</span>
-              <h3>${escapeHtml(book.title)}</h3>
-            </div>
-            <div class="cover-foot">
-              <div class="progress-track"><span></span></div>
-              <span>${book.chapters.length} CHAPTERS</span>
-            </div>
-          </div>
-          <div class="book-meta">
-            <strong>${escapeHtml(book.fullTitle)}</strong>
-            <span>${escapeHtml(book.subtitle)} · ${formatNumber(book.charCount)}字</span>
-          </div>
-        </button>
+        <div class="shelf-slot">
+          <button class="shelf-book" type="button" data-book-id="${book.id}" aria-label="阅读${escapeHtml(book.fullTitle)}，${escapeHtml(status)}">
+            ${Bookshelf.book({title:book.title, subtitle:book.roman + ' · 江南', image:coverImage, mark:book.roman, tone:book.order, label:'龙族 · 私人藏书'})}
+            <span class="shelf-info">
+              <strong>${escapeHtml(book.fullTitle)}</strong>
+              <span class="shelf-subtitle">${escapeHtml(book.subtitle)}</span>
+              <span class="shelf-count">${book.chapters.length} 章 · ${formatNumber(book.charCount)}字</span>
+              <span class="shelf-status">${escapeHtml(status)}</span>
+              <span class="shelf-progress"><i style="width:${Math.round(progress * 100)}%"></i></span>
+            </span>
+          </button>
+        </div>
       `;
     }).join("");
 
